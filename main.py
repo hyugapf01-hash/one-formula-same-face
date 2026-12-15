@@ -11,8 +11,7 @@ CHECK: mole left? amber wide-set eyes? bob/hairline same? key from left, warm/co
 
 
 def main() -> None:
-    # Competition gate: UTF-8 text of 1-1000 characters. The formula must
-    # carry its face lock, template slots, three scenes and checklist.
+    # Competition gate: 1-1000 characters, carrying every formula marker.
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     for marker in ("LOCK", "STYLE+LIGHT", "TEMPLATE", "SCENES", "CHECK"):
         assert marker in ENTRY, marker
